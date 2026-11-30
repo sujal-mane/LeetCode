@@ -45,6 +45,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Matrix
 |  |
@@ -103,8 +104,21 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
+## Number Theory
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
