@@ -104,6 +104,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sujal-mane/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Combinatorics
 |  |
@@ -121,4 +122,8 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sujal-mane/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
