@@ -82,6 +82,7 @@
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Two Pointers
 |  |
@@ -105,6 +106,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sujal-mane/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sujal-mane/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -132,4 +134,8 @@
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
