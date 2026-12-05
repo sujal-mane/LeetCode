@@ -106,6 +106,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
+| [0728-self-dividing-numbers](https://github.com/sujal-mane/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sujal-mane/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sujal-mane/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
