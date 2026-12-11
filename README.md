@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
+| [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
 ## Bit Manipulation
 |  |
@@ -76,6 +77,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/sujal-mane/LeetCode/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
@@ -105,6 +107,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
+| [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
 | [0728-self-dividing-numbers](https://github.com/sujal-mane/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -140,4 +143,8 @@
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
