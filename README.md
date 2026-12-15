@@ -117,6 +117,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sujal-mane/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/sujal-mane/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sujal-mane/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1922-count-good-numbers](https://github.com/sujal-mane/LeetCode/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Combinatorics
 |  |
@@ -146,6 +147,7 @@
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
+| [1922-count-good-numbers](https://github.com/sujal-mane/LeetCode/tree/master/1922-count-good-numbers) |
 ## Pigeonhole Principle
 |  |
 | ------- |
