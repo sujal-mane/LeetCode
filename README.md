@@ -110,6 +110,7 @@
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
 | [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
+| [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
 | [0728-self-dividing-numbers](https://github.com/sujal-mane/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
@@ -161,4 +162,16 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
