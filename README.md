@@ -70,6 +70,7 @@
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Simulation
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Two Pointers
 |  |
 | ------- |
@@ -100,10 +102,12 @@
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Math
 |  |
 | ------- |
@@ -119,11 +123,13 @@
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sujal-mane/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1922-count-good-numbers](https://github.com/sujal-mane/LeetCode/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Number Theory
 |  |
 | ------- |
@@ -176,4 +182,8 @@
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
+## Fermat's Little Theorem
+|  |
+| ------- |
+| [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 <!---LeetCode Topics End-->
