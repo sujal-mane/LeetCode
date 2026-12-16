@@ -123,6 +123,7 @@
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sujal-mane/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1922-count-good-numbers](https://github.com/sujal-mane/LeetCode/tree/master/1922-count-good-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2544-alternating-digit-sum](https://github.com/sujal-mane/LeetCode/tree/master/2544-alternating-digit-sum) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Combinatorics
 |  |
