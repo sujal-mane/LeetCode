@@ -13,6 +13,7 @@
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/sujal-mane/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Depth-First Search
 |  |
 | ------- |
