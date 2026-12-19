@@ -1,19 +1,15 @@
 class Solution {
     public char findTheDifference(String s, String t) {
-        Map<Character , Integer > mp= new HashMap<>();
-        for(char ele : s.toCharArray()){
-            if(!mp.containsKey(ele)) mp.put(ele , 1);
-            else mp.put(ele , mp.get(ele)+1);
+        char[] arr = s.toCharArray();
+        char ans=0;
+        for(char ch : arr){
+           ans  ^=ch;
         }
-         for(char ele : t.toCharArray()){
-            if(!mp.containsKey(ele)) mp.put(ele , 1);
-            else mp.put(ele , mp.get(ele)+1);
+         char[] arr2 = t.toCharArray();
+        
+        for(char ch : arr2){
+           ans  ^=ch;
         }
-       for (Character ch : mp.keySet()) {
-            if (mp.get(ch) % 2 != 0)
-                return ch;
-        }
-
-        return ' ';
+        return ans;
     }
 }
