@@ -10,6 +10,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sujal-mane/LeetCode/tree/master/0078-subsets) |
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -43,6 +44,7 @@
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sujal-mane/LeetCode/tree/master/0078-subsets) |
 | [0200-number-of-islands](https://github.com/sujal-mane/LeetCode/tree/master/0200-number-of-islands) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
@@ -188,4 +190,8 @@
 |  |
 | ------- |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sujal-mane/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
