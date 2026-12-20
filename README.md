@@ -17,6 +17,7 @@
 | [0461-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/sujal-mane/LeetCode/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
+| [0693-binary-number-with-alternating-bits](https://github.com/sujal-mane/LeetCode/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/sujal-mane/LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sujal-mane/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
