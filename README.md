@@ -15,6 +15,7 @@
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0461-hamming-distance) |
+| [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
@@ -52,6 +53,7 @@
 | [0200-number-of-islands](https://github.com/sujal-mane/LeetCode/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -131,6 +133,7 @@
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
 | [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
+| [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0728-self-dividing-numbers](https://github.com/sujal-mane/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
