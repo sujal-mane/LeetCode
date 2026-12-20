@@ -1,16 +1,14 @@
 class Solution {
     public boolean hasAlternatingBits(int n) {
-        
-        int prv=-1;
-        int curr=0;
-        int check=0;
-        while( n!=0){
-            curr =( n & 1);
-           
-            if( prv!=-1 && prv==curr ) return false;
-            prv=curr;
-            n >>=1;
-        }
-        return true;
+
+        int x = n ^ (n >> 1);
+
+        return (x & (x + 1)) == 0;
     }
 }
+//n       = 1010
+//n >> 1  = 0101
+//XOR     = 1111
+//For a number consisting entirely of consecutive ones:
+ //x & (x +1)==0
+ //x + 1 means if it is 1111 after x +1 they will be 10000
