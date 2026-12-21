@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/sujal-mane/LeetCode/tree/master/0078-subsets) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/sujal-mane/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
