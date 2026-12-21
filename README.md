@@ -22,6 +22,7 @@
 | [0693-binary-number-with-alternating-bits](https://github.com/sujal-mane/LeetCode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1009-complement-of-base-10-integer](https://github.com/sujal-mane/LeetCode/tree/master/1009-complement-of-base-10-integer) |
+| [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sujal-mane/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -64,6 +65,7 @@
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
+| [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -90,6 +92,7 @@
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
+| [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Simulation
@@ -108,6 +111,7 @@
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
@@ -225,4 +229,8 @@
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
+## Trie
+|  |
+| ------- |
+| [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 <!---LeetCode Topics End-->
