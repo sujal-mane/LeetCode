@@ -7,6 +7,7 @@
 | [0062-unique-paths](https://github.com/sujal-mane/LeetCode/tree/master/0062-unique-paths) |
 | [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/sujal-mane/LeetCode/tree/master/0338-counting-bits) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | [0476-number-complement](https://github.com/sujal-mane/LeetCode/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/sujal-mane/LeetCode/tree/master/0693-binary-number-with-alternating-bits) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1009-complement-of-base-10-integer](https://github.com/sujal-mane/LeetCode/tree/master/1009-complement-of-base-10-integer) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/sujal-mane/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -61,6 +63,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
