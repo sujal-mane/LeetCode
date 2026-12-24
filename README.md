@@ -71,6 +71,7 @@
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -245,4 +246,5 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
