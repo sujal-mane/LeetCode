@@ -63,6 +63,7 @@
 | [0090-subsets-ii](https://github.com/sujal-mane/LeetCode/tree/master/0090-subsets-ii) |
 | [0200-number-of-islands](https://github.com/sujal-mane/LeetCode/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
+| [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
@@ -236,4 +237,12 @@
 |  |
 | ------- |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
