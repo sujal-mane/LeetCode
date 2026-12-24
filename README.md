@@ -75,6 +75,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -247,4 +248,5 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
+| [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 <!---LeetCode Topics End-->
