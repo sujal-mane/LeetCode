@@ -67,6 +67,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
+| [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -114,6 +115,7 @@
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
+| [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
@@ -247,6 +249,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 <!---LeetCode Topics End-->
