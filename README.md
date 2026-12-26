@@ -79,6 +79,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2848-points-that-intersect-with-cars](https://github.com/sujal-mane/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 ## Matrix
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
+| [2848-points-that-intersect-with-cars](https://github.com/sujal-mane/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 ## Two Pointers
 |  |
 | ------- |
@@ -257,4 +259,5 @@
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1854-maximum-population-year](https://github.com/sujal-mane/LeetCode/tree/master/1854-maximum-population-year) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2848-points-that-intersect-with-cars](https://github.com/sujal-mane/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 <!---LeetCode Topics End-->
