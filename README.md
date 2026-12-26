@@ -78,6 +78,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sujal-mane/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/sujal-mane/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 ## Matrix
@@ -258,6 +259,7 @@
 | [1109-corporate-flight-bookings](https://github.com/sujal-mane/LeetCode/tree/master/1109-corporate-flight-bookings) |
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1854-maximum-population-year](https://github.com/sujal-mane/LeetCode/tree/master/1854-maximum-population-year) |
+| [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/sujal-mane/LeetCode/tree/master/2848-points-that-intersect-with-cars) |
 <!---LeetCode Topics End-->
