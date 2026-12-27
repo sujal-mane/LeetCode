@@ -79,6 +79,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/sujal-mane/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sujal-mane/LeetCode/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
@@ -140,6 +141,7 @@
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -147,11 +149,13 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 ## Math
 |  |
@@ -263,6 +267,7 @@
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1854-maximum-population-year](https://github.com/sujal-mane/LeetCode/tree/master/1854-maximum-population-year) |
 | [1991-find-the-middle-index-in-array](https://github.com/sujal-mane/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sujal-mane/LeetCode/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
