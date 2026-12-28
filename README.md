@@ -69,6 +69,7 @@
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1109-corporate-flight-bookings](https://github.com/sujal-mane/LeetCode/tree/master/1109-corporate-flight-bookings) |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -126,6 +127,7 @@
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
@@ -266,6 +268,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1109-corporate-flight-bookings](https://github.com/sujal-mane/LeetCode/tree/master/1109-corporate-flight-bookings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
