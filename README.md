@@ -70,6 +70,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/sujal-mane/LeetCode/tree/master/1109-corporate-flight-bookings) |
 | [1178-number-of-valid-words-for-each-puzzle](https://github.com/sujal-mane/LeetCode/tree/master/1178-number-of-valid-words-for-each-puzzle) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -115,6 +116,7 @@
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/sujal-mane/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 ## Hash Table
 |  |
@@ -153,6 +155,7 @@
 | [0268-missing-number](https://github.com/sujal-mane/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
+| [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sujal-mane/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/sujal-mane/LeetCode/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
@@ -222,6 +225,7 @@
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/sujal-mane/LeetCode/tree/master/0264-ugly-number-ii) |
+| [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -271,6 +275,7 @@
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/sujal-mane/LeetCode/tree/master/1109-corporate-flight-bookings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sujal-mane/LeetCode/tree/master/1732-find-the-highest-altitude) |
