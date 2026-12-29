@@ -6,9 +6,9 @@ class Solution {
             int l=ranges[i][0];
             int r=ranges[i][1];
             arr[l] +=1;
-            if(r + 1 <=51){
+            
                 arr[r+1] -=1; 
-            }
+            
         }
         for(int i=1 ; i < 51; i++){
             arr[i] +=arr[i-1];
