@@ -67,6 +67,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sujal-mane/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
+| [0523-continuous-subarray-sum](https://github.com/sujal-mane/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/sujal-mane/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -128,6 +129,7 @@
 | [0389-find-the-difference](https://github.com/sujal-mane/LeetCode/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/sujal-mane/LeetCode/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/sujal-mane/LeetCode/tree/master/0500-keyboard-row) |
+| [0523-continuous-subarray-sum](https://github.com/sujal-mane/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/sujal-mane/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -174,6 +176,7 @@
 | [0326-power-of-three](https://github.com/sujal-mane/LeetCode/tree/master/0326-power-of-three) |
 | [0372-super-pow](https://github.com/sujal-mane/LeetCode/tree/master/0372-super-pow) |
 | [0477-total-hamming-distance](https://github.com/sujal-mane/LeetCode/tree/master/0477-total-hamming-distance) |
+| [0523-continuous-subarray-sum](https://github.com/sujal-mane/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0728-self-dividing-numbers](https://github.com/sujal-mane/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/sujal-mane/LeetCode/tree/master/1201-ugly-number-iii) |
@@ -220,6 +223,7 @@
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/sujal-mane/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
@@ -273,6 +277,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sujal-mane/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/sujal-mane/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/sujal-mane/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sujal-mane/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1094-car-pooling](https://github.com/sujal-mane/LeetCode/tree/master/1094-car-pooling) |
