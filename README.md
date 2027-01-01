@@ -85,6 +85,7 @@
 | [2206-divide-array-into-equal-pairs](https://github.com/sujal-mane/LeetCode/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sujal-mane/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [2536-increment-submatrices-by-one](https://github.com/sujal-mane/LeetCode/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sujal-mane/LeetCode/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
@@ -94,6 +95,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/sujal-mane/LeetCode/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/sujal-mane/LeetCode/tree/master/1672-richest-customer-wealth) |
+| [2536-increment-submatrices-by-one](https://github.com/sujal-mane/LeetCode/tree/master/2536-increment-submatrices-by-one) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -289,6 +291,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/sujal-mane/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/sujal-mane/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2485-find-the-pivot-integer](https://github.com/sujal-mane/LeetCode/tree/master/2485-find-the-pivot-integer) |
+| [2536-increment-submatrices-by-one](https://github.com/sujal-mane/LeetCode/tree/master/2536-increment-submatrices-by-one) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sujal-mane/LeetCode/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/sujal-mane/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/sujal-mane/LeetCode/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
